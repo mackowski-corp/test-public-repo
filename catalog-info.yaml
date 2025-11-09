@@ -1,1 +1,13 @@
-
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: 10x-github-policies
+  description: GitHub Policy Enforcer application
+  tags:
+    - dotnet
+    - blazor
+    - github-app
+spec:
+  type: service
+  lifecycle: production
+  owner: appsec 
